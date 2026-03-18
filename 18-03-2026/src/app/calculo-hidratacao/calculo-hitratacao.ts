@@ -18,7 +18,7 @@ export class CalculoHidratacao {
     let agua = this.peso / 35;
 
     if (this.atividade == "sedentario") {
-      agua = agua / 1;
+      agua = agua * 1;
     } 
     else if (this.atividade == "moderado") {
       agua = agua * 1.2;
