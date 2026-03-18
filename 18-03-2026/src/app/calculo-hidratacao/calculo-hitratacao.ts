@@ -3,7 +3,7 @@ import { Component } from '@angular/core';
 
 @Component({
   selector: 'app-calculo-hitratacao',
-  imports: [],
+  imports: [ Component  ],
   templateUrl: './calculo-hitratacao.html',
   styleUrl: './calculo-hitratacao.css',
 })

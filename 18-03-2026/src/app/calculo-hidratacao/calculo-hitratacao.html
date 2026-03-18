@@ -1,14 +1,14 @@
 <div class="calculadora-container">
-  <h1>Calculadora IMC</h1>
+  <h1>Calculadora de Hidratação</h1>
   
   <input type="number" [(ngModel)]="peso" placeholder="Peso (Kg)">
-   <input type="number" [(ngModel)]="peso" placeholder="Peso (Kg)">
+   <input type="number" [(ngModel)]="formulario" placeholder="formulario (Kg)">
  
   
   <button (click)="calcular() ()">Calcular</button>
 
   <div *ngIf="calcularHitratacao> 0" class="resultado-box">
-    <p>Seu IMC: <strong>{{ agua }}</strong></p>
+    <p>Seu IMC: <strong>{{  }}</strong></p>
     <p>Situação: <strong>{{ resultado }}</strong></p>
   </div>
 </div>
